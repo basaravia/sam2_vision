@@ -1,0 +1,5 @@
+torch>=2.4.0
+torchvision>=0.19.0
+sam2>=1.1.0
+opencv-python>=4.12.0
+numpy>=2.1.0
